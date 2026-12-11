@@ -10,3 +10,7 @@ else()
     message(STATUS "Internet connection identified")
     set(INTERNET_CONNECTION ON)
 endif()
+
+# The upstream server is retired; force ON so BUILD_WITH_TM2 is honored.
+# Firmware is supplied locally via -DREALSENSE_FIRMWARE_URL=file://...
+set(INTERNET_CONNECTION ON)
